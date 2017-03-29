@@ -25,9 +25,11 @@ Done:
 * Camera interface (new s3c-fimc driver based on mainline s5p-fimc)
 * Hardware JPEG codec (new s3c-jpeg driver based on mainline s5p-jpeg)
 * Camera sensor (s5k4ca)
+
 Work in progress:
 
 * Bluetooth audio support (PCM interface support in ak4671 driver)
+
 To do:
 
 * Compass (drivers exist, untested)
